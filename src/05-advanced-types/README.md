@@ -10,6 +10,7 @@ Mapped types, conditional types, and the built-in utility types (`Partial`, `Pic
 - `brandedTypesAndAssertions.ts` — branded (nominal) types so structurally-identical strings like `UserId`/`OrderId` can't be mixed up, assertion functions (`asserts value is string`) that narrow by throwing instead of returning a boolean, and `asserts this is ...` for narrowing a method's own instance
 - `functionTypesAndKeyRemapping.ts` — `Parameters`, `ReturnType` and `Awaited` for pulling types out of a function, a custom `infer` on a function type, and key remapping with `as` to generate new property names or drop keys
 - `mappedModifiersAndConstGenerics.ts` — the `-?` and `-readonly` mapped modifiers, hand-written `Exclude`/`Extract`/`NonNullable`, `const` type parameters for literal inference, and `NoInfer<T>`
+- `templateLiteralParsingAndPaths.ts` — parsing a string type with `infer` in a template literal (a recursive `Split`), generating every dot-notation path of a nested object type, and a typed `getPath` that rejects invalid paths
 
 ## Run
 
@@ -20,4 +21,5 @@ npm run run -- src/05-advanced-types/recursiveAndDeepUtilityTypes.ts
 npm run run -- src/05-advanced-types/brandedTypesAndAssertions.ts
 npm run run -- src/05-advanced-types/functionTypesAndKeyRemapping.ts
 npm run run -- src/05-advanced-types/mappedModifiersAndConstGenerics.ts
+npm run run -- src/05-advanced-types/templateLiteralParsingAndPaths.ts
 ```
